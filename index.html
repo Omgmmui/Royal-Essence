@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Essence | Luxury Fragrances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">RE</div>
+            <div class="loader-text">Royal Essence</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Royal Essence</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Fragrances</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#bestsellers" class="nav-link">Best Sellers</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="nav-icon-btn cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-animate="fade-up">Discover Your Signature Scent</h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">Luxury fragrances crafted for timeless elegance</p>
+            <div class="hero-buttons" data-animate="fade-up" data-delay="400">
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+                <a href="#about" class="btn btn-secondary">Explore</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Collection</span>
+                <h2 class="section-title">Featured Fragrances</h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-gem"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=500&fit=crop" alt="Royal Oud">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Oud</h3>
+                        <p class="product-description">Rich oud wood with precious spices</p>
+                        <div class="product-price">$189.00</div>
+                        <button class="btn-add-cart" data-product="Royal Oud" data-price="189">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&h=500&fit=crop" alt="Midnight Rose">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Rose</h3>
+                        <p class="product-description">Dark rose with vanilla velvet</p>
+                        <div class="product-price">$165.00</div>
+                        <button class="btn-add-cart" data-product="Midnight Rose" data-price="165">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="300">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523293188086-b431e93f9afb?w=400&h=500&fit=crop" alt="Golden Amber">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Amber</h3>
+                        <p class="product-description">Warm amber with sandalwood</p>
+                        <div class="product-price">$145.00</div>
+                        <button class="btn-add-cart" data-product="Golden Amber" data-price="145">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="400">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400&h=500&fit=crop" alt="Silver Mist">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silver Mist</h3>
+                        <p class="product-description">Fresh citrus with white musk</p>
+                        <div class="product-price">$125.00</div>
+                        <button class="btn-add-cart" data-product="Silver Mist" data-price="125">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="500">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578862336106-2bfd4757c9d5?w=400&h=500&fit=crop" alt="Velvet Noir">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Noir</h3>
+                        <p class="product-description">Deep vanilla with patchouli</p>
+                        <div class="product-price">$175.00</div>
+                        <button class="btn-add-cart" data-product="Velvet Noir" data-price="175">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-animate="fade-up" data-delay="600">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=400&h=500&fit=crop" alt="Ivory Bloom">
+                        <div class="product-overlay">
+                            <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ivory Bloom</h3>
+                        <p class="product-description">White florals with bergamot</p>
+                        <div class="product-price">$155.00</div>
+                        <button class="btn-add-cart" data-product="Ivory Bloom" data-price="155">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-animate="fade-right">
+                    <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=600&h=800&fit=crop" alt="Royal Essence Craftsmanship">
+                    <div class="about-image-frame"></div>
+                </div>
+                <div class="about-content" data-animate="fade-left">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">The Art of Perfumery</h2>
+                    <p>Since our inception, Royal Essence has been dedicated to the pursuit of olfactory perfection. Each fragrance is a masterwork, crafted with rare ingredients from around the world and aged to perfection.</p>
+                    <p>Our master perfumers blend traditional techniques with contemporary innovation, creating scents that transcend time and capture the essence of luxury.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Natural Ingredients</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-flask"></i>
+                            <span>Expert Craftsmanship</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-gem"></i>
+                            <span>Premium Quality</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="bestsellers" id="bestsellers">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Top Picks</span>
+                <h2 class="section-title">Best Sellers</h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-gem"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="bestsellers-carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">#1 Seller</div>
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=300&h=400&fit=crop" alt="Royal Oud">
+                        <div class="bestseller-info">
+                            <h4>Royal Oud</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>$189.00</p>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">#2 Seller</div>
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=300&h=400&fit=crop" alt="Midnight Rose">
+                        <div class="bestseller-info">
+                            <h4>Midnight Rose</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>$165.00</p>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <div class="bestseller-badge">#3 Seller</div>
+                        <img src="https://images.unsplash.com/photo-1523293188086-b431e93f9afb?w=300&h=400&fit=crop" alt="Golden Amber">
+                        <div class="bestseller-info">
+                            <h4>Golden Amber</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>$145.00</p>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=300&h=400&fit=crop" alt="Silver Mist">
+                        <div class="bestseller-info">
+                            <h4>Silver Mist</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>$125.00</p>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <img src="https://images.unsplash.com/photo-1578862336106-2bfd4757c9d5?w=300&h=400&fit=crop" alt="Velvet Noir">
+                        <div class="bestseller-info">
+                            <h4>Velvet Noir</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>$175.00</p>
+                        </div>
+                    </div>
+                    <div class="bestseller-card">
+                        <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=300&h=400&fit=crop" alt="Ivory Bloom">
+                        <div class="bestseller-info">
+                            <h4>Ivory Bloom</h4>
+                            <div class="bestseller-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>$155.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="section-divider">
+                    <span></span>
+                    <i class="fas fa-gem"></i>
+                    <span></span>
+                </div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Royal Oud has become my signature scent. The depth and complexity of this fragrance is unmatched. I receive compliments every time I wear it."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="James Wilson">
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <span>CEO, TechVentures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The quality of Royal Essence fragrances is exceptional. Midnight Rose is absolutely divine - elegant, sophisticated, and long-lasting."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Sarah Mitchell">
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span>Fashion Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="300">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I've been a loyal customer for years. The craftsmanship and attention to detail in every bottle is evident. Truly a luxury experience."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Michael Chen">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Investment Banker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content" data-animate="fade-up">
+                <div class="newsletter-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Be the first to know about new arrivals, exclusive offers, and fragrance insights.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn-subscribe">
+                            <span>Subscribe</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">Royal Essence</a>
+                        <p>Crafting luxury fragrances for those who appreciate the finer things in life since 2010.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#products">Fragrances</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#bestsellers">Best Sellers</a></li>
+                            <li><a href="#testimonials">Reviews</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Customer Care</h4>
+                        <ul>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Lane, Paris, France</li>
+                            <li><i class="fas fa-phone"></i> +1 (800) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> contact@royalessence.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Royal Essence. All rights reserved. | Designed with elegance</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Popup -->
+    <div class="cart-popup" id="cartPopup">
+        <div class="cart-header">
+            <h3>Shopping Bag</h3>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your bag is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
